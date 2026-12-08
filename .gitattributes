@@ -1,0 +1,2 @@
+bi-bench/**/*.csv filter=lfs diff=lfs merge=lfs -text
+bi-bench/**/*.pbix filter=lfs diff=lfs merge=lfs -text
